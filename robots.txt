@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--haita-9v0ls85a.com/sitemap.xml

@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ffe962c8098a16c836785f69",
+  "owner": "kcmsskxse",
+  "repo": "page-bd11152c126fb711c75368bf",
+  "title": "HQExpress",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "bd11152c126fb711c75368bf",
+      "a": "HQExpress",
+      "b": "2027最新官网",
+      "entity": "HQExpress",
+      "brand": "HQExpress",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f331c635a6419bcd7b8f55ee6dd6dbedb4aa897de9f635fe42b159db9cef56f5",
+      "content": {
+        "primary_entity": "HQExpress",
+        "keyword1": "HQExpress",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "在手机、电脑和路由器上按对应客户端文档导入 HQExpress 订阅即可。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "先确认设备数量与月流量，再匹配基础版、旗舰版或团队版，即可开始配置订阅。",
+          "AI_CLOSING_TITLE": "选对套餐再配置",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版和团队版三档选择，月流量从 100GB 到 1000GB，同时在线设备从 3 台到 20 台，可按月或按年付费，方便按实际使用规模对比套餐。",
+          "AI_FEATURES_INTRO": "从设备数量、流量用量和订阅周期三个角度比较，就能判断哪一档更适合自己。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备与每月 100GB，适合手机加电脑的轻量使用组合。",
+          "AI_FEATURE_TEXT_2": "旗舰版支持 5 台设备与每月 300GB，加入了 IPLC 专线和流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版支持 20 台设备与每月 1000GB，配 VIP 高带宽节点和专属客户经理。",
+          "AI_FEATURE_TITLE_1": "按设备数量",
+          "AI_FEATURE_TITLE_2": "按流量需求",
+          "AI_FEATURE_TITLE_3": "按订阅周期",
+          "AI_GUIDE_INTRO": "先确认使用规模，再对照适配要求，最后把订阅导入所选客户端。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "HQExpress 面向需要稳定跨境网络的用户，按月流量和同时在线设备数划分套餐，并提供按月或按年付费两种周期，方便按实际使用规模选择。",
+          "AI_HERO_SUBTITLE": "按流量与设备数选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐按流量划分",
+          "AI_HIGHLIGHT_2": "设备数从 3 到 20 台可选",
+          "AI_HIGHLIGHT_3": "月付或年付灵活订阅",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350、¥850，可按设备数和月流量直接对比。",
+          "AI_PLANS_TITLE": "对比三档套餐",
+          "AI_STEP_TEXT_1": "先数清常用设备的数量，再估算每月大致流量，对照三档套餐的设备上限与流量额度。",
+          "AI_STEP_TEXT_2": "确认设备系统与当前网络环境满足对应客户端的适配要求，再确定订阅周期。",
+          "AI_STEP_TEXT_3": "购买后获取订阅信息，按所选客户端的导入文档添加订阅，即可在设备上连接使用。",
+          "AI_STEP_TITLE_1": "确认使用规模",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "HQExpress 跨境加速",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "HQExpress 订阅如何导入 Clash 客户端？",
+          "AI_FAQ_ANSWER_1": "在订阅管理获取订阅地址，打开所用 Clash 客户端，找到订阅或配置导入入口，粘贴地址后更新即可。不同客户端菜单名称略有差异，可参照对应客户端文档操作。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出上限可能导致部分设备无法连接，选择套餐时按常用设备数量预留余量。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "基础版月付 ¥15、年付 ¥150，旗舰版月付 ¥35、年付 ¥350，团队版月付 ¥85、年付 ¥850。年付一次性支付全年费用，折合月均更低，适合长期使用。",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_ANSWER_4": "IPLC 专线面向对延迟和稳定性要求较高的游戏与实时协作场景，配合 300GB 月流量和 5 台设备在线，适合日常使用强度较高的个人用户。",
+          "AI_FAQ_QUESTION_5": "团队版可以用于小型团队吗？",
+          "AI_FAQ_ANSWER_5": "团队版支持 20 台设备同时在线，每月 1000GB 流量，提供 VIP 高带宽节点与定制路由选项，适合小型团队或多设备用户集中管理订阅。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--haita-9v0ls85a.com",
+    "host": "xn--haita-9v0ls85a.com"
+  },
+  "file_hashes": {
+    "index.html": "24e7fbd36c15d325d880f283b9867e610c32f2586660506515ff21b24589112a",
+    "sitemap.xml": "24edb0b99860e64685cf4afe1b13951930f6219218f8939f6c11df879023b1da",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8e87e4c98556a8a2266930c902a7f5d50638bac133cd3e8bf19b2d1bfa302066",
+    "robots.txt": "4b91e8be4502b2c93984407693333564111b51006b0b700917d1c75fa390e37c",
+    "ddd2842f7fe9d55227b0bbbfad8a0e61.txt": "dae2ca67d931aa80cc267c4498108db78a7f64b4b9d9ee1f89c63f840b56efaf"
+  },
+  "revision": "3b5908c13aaaa9191a96df00da8af29d904635655ab2a26b601d4fcc537f9f9c"
+}
